@@ -9,6 +9,7 @@ for day in days:
         print("it has to be between 0 and 24")
         today = int(input(f"how many hours did you work on {day} ? ")) 
     hours += today 
+    
 
                     
 if hours == 0:
