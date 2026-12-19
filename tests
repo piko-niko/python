@@ -1,6 +1,6 @@
-def greet():
-    print("2. inside the function")
-
-print("1. start")
-greet()                      # jump up, run, come back
-print("3. back in main code")
+menu = {
+    "burger": 12,
+    "pizza": "hefty",
+    "khachapuri": 14
+}
+print(menu["hefty"])
